@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="YazanTouch — a simple site about music: genres, instruments, and a brief timeline." />
+  <title>YazanTouch • Music</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="container nav">
+      <a class="brand" href="#home" aria-label="Go to home">YazanTouch</a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="primary-nav">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+      <nav id="primary-nav" class="primary-nav" aria-label="Primary">
+        <a href="#home">Home</a>
+        <a href="#genres">Genres</a>
+        <a href="#instruments">Instruments</a>
+        <a href="#timeline">Timeline</a>
+        <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle dark mode" title="Toggle theme">🌙</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="home" class="hero">
+    <div class="container hero-inner">
+      <h1>The Sound of YazanTouch</h1>
+      <p class="lead">Explore music styles, discover instruments, and trace the evolution of sound.</p>
+      <div class="actions">
+        <a class="btn primary" href="#genres">Explore Genres</a>
+        <a class="btn" href="#instruments">Discover Instruments</a>
+      </div>
+    </div>
+    <div class="hero-bg" aria-hidden="true"></div>
+  </main>
+
+  <section id="genres" class="section">
+    <div class="container">
+      <h2>Genres</h2>
+      <p class="section-lead">From classical symphonies to electronic beats. Use the search to filter.</p>
+
+      <div class="toolbar">
+        <input id="genreSearch" class="input" type="search" placeholder="Search genres (e.g., jazz, upbeat, acoustic)" aria-label="Search genres" />
+      </div>
+
+      <div class="grid cards" id="genreCards" aria-live="polite">
+        <article class="card genre-card" data-tags="rock guitar drums energy live band">
+          <h3>Rock</h3>
+          <p>Electric guitars and strong rhythms; from classic to alternative and indie.</p>
+          <ul class="meta">
+            <li>Instruments: Electric guitar, bass, drums</li>
+            <li>Artists: The Beatles, Led Zeppelin, Foo Fighters</li>
+          </ul>
+        </article>
+        <article class="card genre-card" data-tags="jazz swing improv saxophone smooth complex">
+          <h3>Jazz</h3>
+          <p>Improvisation, swing, and complex harmonies; bebop to cool and fusion.</p>
+          <ul class="meta">
+            <li>Instruments: Saxophone, trumpet, piano, double bass</li>
+            <li>Artists: Miles Davis, Ella Fitzgerald, John Coltrane</li>
+          </ul>
+        </article>
+        <article class="card genre-card" data-tags="classical orchestral symphony baroque romantic opera">
+          <h3>Classical</h3>
+          <p>Orchestral and chamber music across Baroque, Classical, Romantic, and modern eras.</p>
+          <ul class="meta">
+            <li>Instruments: Violin, cello, piano, flute</li>
+            <li>Composers: Bach, Mozart, Beethoven</li>
+          </ul>
+        </article>
+        <article class="card genre-card" data-tags="hip hop rap beats mc urban sampling rhythm">
+          <h3>Hip-Hop</h3>
+          <p>Rhythmic speech (rap), DJing, and sampling shape this influential genre.</p>
+          <ul class="meta">
+            <li>Elements: MC, DJ, drum machines, samples</li>
+            <li>Artists: Tupac, Notorious B.I.G., Kendrick Lamar</li>
+          </ul>
+        </article>
+        <article class="card genre-card" data-tags="electronic edm synth dance club ambient techno house">
+          <h3>Electronic</h3>
+          <p>Synthesizers and digital production power styles from ambient to club house and techno.</p>
+          <ul class="meta">
+            <li>Tools: DAWs, synthesizers, samplers</li>
+            <li>Artists: Kraftwerk, Daft Punk, Aphex Twin</li>
+          </ul>
+        </article>
+        <article class="card genre-card" data-tags="pop catchy mainstream vocals chart modern">
+          <h3>Pop</h3>
+          <p>Melodic and catchy, designed for broad appeal across radio and streaming.</p>
+          <ul class="meta">
+            <li>Elements: Vocals, hooks, polished production</li>
+            <li>Artists: Madonna, Michael Jackson, Taylor Swift</li>
+          </ul>
+        </article>
+        <article class="card genre-card" data-tags="blues soulful guitar 12-bar roots emotion">
+          <h3>Blues</h3>
+          <p>Expressive melodies, call-and-response, and the 12-bar form.</p>
+          <ul class="meta">
+            <li>Instruments: Guitar, harmonica, piano</li>
+            <li>Artists: B.B. King, Muddy Waters, Etta James</li>
+          </ul>
+        </article>
+        <article class="card genre-card" data-tags="reggae jamaica groove offbeat skank roots">
+          <h3>Reggae</h3>
+          <p>Laid-back grooves with offbeat rhythms and socially conscious lyrics.</p>
+          <ul class="meta">
+            <li>Instruments: Rhythm guitar, bass, drums</li>
+            <li>Artists: Bob Marley, Peter Tosh, Burning Spear</li>
+          </ul>
+        </article>
+        <article class="card genre-card" data-tags="country storytelling acoustic fiddle americana roots">
+          <h3>Country</h3>
+          <p>Story-driven songs with acoustic textures, from Nashville to modern Americana.</p>
+          <ul class="meta">
+            <li>Instruments: Acoustic guitar, pedal steel, fiddle</li>
+            <li>Artists: Johnny Cash, Dolly Parton, Kacey Musgraves</li>
+          </ul>
+        </article>
+        <article class="card genre-card" data-tags="metal heavy distorted guitar double-kick aggressive">
+          <h3>Metal</h3>
+          <p>High-gain guitars, powerful drums, and intense vocals from thrash to symphonic.</p>
+          <ul class="meta">
+            <li>Instruments: Electric guitar, bass, drums</li>
+            <li>Artists: Metallica, Iron Maiden, Nightwish</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="instruments" class="section alt">
+    <div class="container">
+      <h2>Instruments</h2>
+      <p class="section-lead">Families of instruments and where you’ll hear them.</p>
+      <div class="grid cards">
+        <article class="card">
+          <h3>Strings</h3>
+          <p>Violin, viola, cello, double bass, guitar, harp</p>
+          <p>Found in: Classical orchestras, folk, rock, pop</p>
+        </article>
+        <article class="card">
+          <h3>Percussion</h3>
+          <p>Drum kit, timpani, marimba, bongos, cajón</p>
+          <p>Found in: Almost every genre, from rock to world music</p>
+        </article>
+        <article class="card">
+          <h3>Woodwinds</h3>
+          <p>Flute, clarinet, oboe, bassoon, saxophone</p>
+          <p>Found in: Classical, jazz, marching bands</p>
+        </article>
+        <article class="card">
+          <h3>Brass</h3>
+          <p>Trumpet, trombone, French horn, tuba</p>
+          <p>Found in: Classical, jazz, funk, brass bands</p>
+        </article>
+        <article class="card">
+          <h3>Keyboard</h3>
+          <p>Piano, organ, synthesizer, electric piano</p>
+          <p>Found in: Classical, jazz, pop, electronic</p>
+        </article>
+        <article class="card">
+          <h3>Electronic</h3>
+          <p>Samplers, drum machines, modular synths</p>
+          <p>Found in: Electronic, hip‑hop, pop, film scoring</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="timeline" class="section">
+    <div class="container">
+      <h2>Timeline</h2>
+      <p class="section-lead">A simplified journey through Western music history.</p>
+      <div class="timeline" role="list">
+        <div class="era" role="listitem">
+          <h3>Medieval</h3>
+          <p>c. 500–1400</p>
+          <p>Monophonic chant evolving into early polyphony.</p>
+        </div>
+        <div class="era" role="listitem">
+          <h3>Renaissance</h3>
+          <p>c. 1400–1600</p>
+          <p>Rich vocal polyphony and modal harmony.</p>
+        </div>
+        <div class="era" role="listitem">
+          <h3>Baroque</h3>
+          <p>c. 1600–1750</p>
+          <p>Birth of opera, concerto, and tonal harmony. Bach and Handel.</p>
+        </div>
+        <div class="era" role="listitem">
+          <h3>Classical</h3>
+          <p>c. 1750–1820</p>
+          <p>Symmetry and clarity; the symphony and string quartet flourish. Mozart, Beethoven.</p>
+        </div>
+        <div class="era" role="listitem">
+          <h3>Romantic</h3>
+          <p>c. 1820–1910</p>
+          <p>Expressive, expansive forms; program music and virtuoso performers.</p>
+        </div>
+        <div class="era" role="listitem">
+          <h3>20th Century</h3>
+          <p>c. 1900–2000</p>
+          <p>Modernism, jazz, film scores, and popular music’s global rise.</p>
+        </div>
+        <div class="era" role="listitem">
+          <h3>Contemporary</h3>
+          <p>c. 2000–Today</p>
+          <p>Genre blending, digital production, and streaming-driven discovery.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <button class="to-top" id="toTop" aria-label="Back to top">↑</button>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© <span id="year"></span> YazanTouch. Built with HTML, CSS, and JavaScript.</p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
